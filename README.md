@@ -180,6 +180,8 @@ I'm focused on understanding **how backend systems are designed, how data moves 
 I'm always open to learning from other developers and connecting with people working with Python and Django.
 
 📧 **Email:** [mbakadiana84@gmail.com](mailto:mbakadiana84@gmail.com)
+📧 **Email:** [dianakarimimbaka@gmail.com](mailto:dianakarimimbaka@gmail.com)
+
 
 ---
 
