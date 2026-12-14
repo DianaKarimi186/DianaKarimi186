@@ -1,190 +1,122 @@
-# Hi, I'm Diana 👋
+# Hi, I'm Diana Karimi 👋
 
-### Python & Django Developer 🐍
+### Software Engineering | Python & Django | Data Analytics
 
-I'm a developer focused on building backend systems with **Python and Django**.
+I'm a Software Engineering professional interested in building practical technology solutions, working with data and understanding how software systems solve real-world problems.
 
-Currently, I'm following a project-based engineering roadmap where each project introduces me to a new backend architecture challenge — from asynchronous processing to financial data integrity and real-time systems.
-
-I learn best by building, debugging, and understanding how systems work behind the scenes.
+My interests span backend development, database management, data analytics and business intelligence. I enjoy learning through practical projects, solving problems and continuously improving my technical skills.
 
 ---
 
-## 🚀 What I'm Working On
+## 🚀 What I'm Working Towards
 
-### 📦 Enterprise Inventory Control
+I'm building my experience through practical projects that combine software development, data management and analytical thinking.
 
-My current project is an inventory management system built with **Python and Django**.
+My areas of interest include:
 
-The goal is to move beyond basic CRUD applications and progressively introduce more advanced backend concepts.
-
-**Current architecture focus:**
-
-* REST API design
-* Authentication and permissions
-* Database query optimisation
-* Asynchronous background tasks
-* API testing
-* Reactive server-rendered interfaces
-
-**Core stack:**
-
-`Python` `Django` `Django REST Framework`
-
-**Infrastructure I'm introducing:**
-
-`Docker` `Redis` `Celery` `HTMX`
-
-> 🚧 Currently in active development.
+- Backend development with Python and Django
+- REST API development and database design
+- Data analysis and business reporting
+- Excel automation and dashboard development
+- Building systems that improve everyday organisational processes
 
 ---
 
-## 🗺️ My 3-Project Engineering Roadmap
+## 💻 Software Development
 
-```text
-01. Enterprise Inventory Control
-              ↓
-02. High-Scale Fintech Ledger
-              ↓
-03. Real-Time Event Logistics
-```
+### Enterprise Inventory Control
 
-Each project is designed to introduce a different backend engineering challenge.
+**Technology:** Python | Django | Django REST Framework
 
----
+An inventory management system developed as a practical backend engineering project.
 
-### 🏗️ 01 — Enterprise Inventory Control
+The project explores concepts such as:
 
-**Focus:** Asynchronous processing and backend performance.
+- REST API design
+- Authentication and permissions
+- Database management
+- Backend architecture
+- Automated testing
+- Server-rendered interfaces
 
-```text
-REST APIs
-    ↓
-Authentication & Permissions
-    ↓
-Redis + Celery Workers
-    ↓
-Database Query Optimisation
-    ↓
-HTMX Reactive Interfaces
-    ↓
-Automated API Testing
-```
+**Status:** Development and public launch currently on hold.
+
+[View Project Repository](https://github.com/DianaKarimi186/enterprise-django-api)
 
 ---
 
-### 💰 02 — High-Scale Fintech Ledger
+## 📊 Data Analytics Portfolio
 
-**Status:** Planned 📋
+I have also been developing practical Excel projects to strengthen my data analysis, reporting and dashboard development skills.
 
-A financial ledger system focused on transaction consistency and data integrity.
+My portfolio currently includes:
 
-**Architecture concepts I plan to explore:**
+**01. School Fees Management System**
 
-* Double-entry bookkeeping
-* Atomic database transactions
-* Idempotent transaction processing
-* Multi-tenant database architecture
-* Financial validation
-* Automated testing
+A solution for organising student records, tracking school fee payments and monitoring financial transactions.
 
-**Planned stack:**
+**02. Inventory Management System**
 
-`Python` `Django` `PostgreSQL`
+An Excel-based inventory solution for monitoring stock levels, tracking inventory records and identifying items requiring attention through automated alerts.
 
----
+**03. Sales Performance Dashboard**
 
-### 🛰️ 03 — Real-Time Event Logistics
+An analysis of fictional sales transactions for Karibu Retail Ltd., using PivotTables, PivotCharts and Excel formulas to present business performance insights.
 
-**Status:** Planned 📋
+**Tools and skills:** Microsoft Excel, data organisation, formulas, PivotTables, PivotCharts, data visualisation and dashboard reporting.
 
-A real-time logistics system focused on event-driven backend architecture.
-
-**Architecture concepts I plan to explore:**
-
-* ASGI applications
-* WebSockets
-* Bi-directional communication
-* Redis Pub/Sub
-* Real-time event streaming
-* Geospatial queries
-
-**Planned stack:**
-
-`Python` `Django` `Django Channels`
+[Explore My Excel Data Analytics Portfolio](https://github.com/DianaKarimi186/Excel-data-analytics-portfolio)
 
 ---
 
-## 🗓️ My 12-Week Backend Engineering Roadmap
+## 🛠️ Technologies & Skills
 
-### Weeks 1–4 | Backend & Distributed Systems Core
+**Programming and Development**
 
-`Django Models` → `REST APIs` → `Authentication` → `Celery` → `Redis` → `API Testing`
+`Python` `Django` `JavaScript` `React` `HTML` `CSS`
 
-### Weeks 5–8 | Performance & Reactive Interfaces
+**Data and Databases**
 
-`Query Optimisation` → `Dashboard Integration` → `HTMX` → `Async System Integration`
+`Microsoft Excel` `SQL` `Database Design` `Data Analysis`
 
-### Weeks 9–10 | Financial Data Integrity
+**Tools and Frameworks**
 
-`PostgreSQL` → `Atomic Transactions` → `Double-Entry Ledger` → `Idempotency`
-
-### Weeks 11–12 | Real-Time Systems
-
-`ASGI` → `Django Channels` → `WebSockets` → `Redis Pub/Sub`
+`Django REST Framework` `Git` `GitHub` `Tailwind CSS`
 
 ---
 
 ## 🧠 How I Learn
 
-```python
-while learning:
-    build()
-    debug()
-    understand()
-    improve()
-```
+I believe in learning by doing.
 
-I'm not trying to collect frameworks.
+My approach is simple:
 
-I'm focused on understanding **how backend systems are designed, how data moves through them, and how they behave as complexity increases**.
+`Learn()` → `Build()` → `Debug()` → `Understand()` → `Improve()`
+
+I value understanding how things work rather than simply learning how to use different technologies. Every project is an opportunity to develop better problem-solving skills and gain practical experience.
 
 ---
 
-## 🎯 Current Focus
+## 🎯 My Goals
 
-```text
-🐍 Python
-🌐 Django
-🔗 Django REST Framework
-🗄️ Database Design
-⚙️ Backend Architecture
-🔄 Asynchronous Systems
-```
+- Become a stronger software developer.
+- Build reliable and maintainable web applications.
+- Improve my understanding of backend architecture and database systems.
+- Develop practical data analytics and business intelligence skills.
+- Create technology solutions that address real organisational challenges.
+- Keep learning, experimenting and documenting my progress.
 
 ---
 
-## 📌 GitHub Goals
+## 📫 Let's Connect
 
-* Build production-style Django projects
-* Write cleaner and maintainable Python code
-* Improve API architecture skills
-* Understand backend performance bottlenecks
-* Build reliable automated tests
-* Document my engineering decisions
+I'm always interested in learning, sharing ideas and connecting with people in software development, technology and data analytics.
+
+- **Email:** mbakadiana84@gmail.com
+- **GitHub:** [DianaKarimi186](https://github.com/DianaKarimi186)
 
 ---
 
-## 📫 Connect With Me
+*Building practical solutions. Working with data. Learning continuously.* 🚀
 
-I'm always open to learning from other developers and connecting with people working with Python and Django.
-
-📧 **Email:** [mbakadiana84@gmail.com](mailto:mbakadiana84@gmail.com)
-📧 **Email:** [dianakarimimbaka@gmail.com](mailto:dianakarimimbaka@gmail.com)
-
-
----
-
-> Building. Debugging. Learning. Improving. 🐍
-
-⭐ Thanks for visiting my profile.
+⭐ Thanks for visiting my profile!
